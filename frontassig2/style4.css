@@ -1,0 +1,159 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fef6e4;
+    color: #4b3b2b;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header {
+    background-color: #a67c52;
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.nav-menu {
+    margin-top: 15px;
+}
+
+.nav-menu a {
+    color: #f3e9d2;
+    text-decoration: none;
+    padding: 10px 18px;
+    margin: 0 8px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-menu a.active, .nav-menu a:hover {
+    background-color: #7c5e2f;
+    color: #fff;
+}
+
+.blog-container, .contact-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.blog-post {
+    background-color: #fff7e6;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.blog-post:hover {
+    box-shadow: 0 8px 16px rgb(0 0 0 / 0.15);
+}
+
+.blog-post h2 {
+    color: #a67338;
+    margin-top: 0;
+}
+
+.post-date {
+    font-size: 0.9rem;
+    color: #8c7a55;
+    margin-bottom: 12px;
+}
+
+.read-more {
+    color: #a67338;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.read-more:hover {
+    color: #7c5e2f;
+}
+
+.contact-form-section {
+    background-color: #fff7e6;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+    margin-bottom: 30px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #5c4730;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #c2a45b;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    border-color: #7c5e2f;
+    outline: none;
+}
+
+.contact-form button {
+    background-color: #a67c52;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #7c5e2f;
+}
+
+.contact-info {
+    font-size: 1.1rem;
+    color: #5c4730;
+    line-height: 1.8;
+}
+
+.contact-info h2 {
+    margin-bottom: 16px;
+    color: #a67338;
+}
+
+.site-footer {
+    background: #7c5e2f;
+    text-align: center;
+    padding: 15px 0;
+    color: #fff;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    .nav-menu a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .blog-container, .contact-container {
+        margin: 20px;
+        padding: 0 10px;
+    }
+}

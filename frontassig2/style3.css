@@ -1,0 +1,104 @@
+body {
+    background: #faf3eb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #4b2e19;
+    margin: 0;
+    padding: 0;
+}
+
+/* Хедер и меню */
+header {
+    background: #6d4927;
+    padding-bottom: 0;
+}
+
+.menu-header {
+    text-align: center;
+    color: #fff4e7;
+    font-size: 2em;
+    font-weight: bold;
+    padding: 34px 0 12px 0;
+    margin: 0;
+}
+
+/* Навигация */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #6d4927;
+    padding-bottom: 18px;
+}
+nav a {
+    color: #fff4e7;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.07em;
+    letter-spacing: 0.5px;
+    padding: 0 4px;
+    transition: color 0.2s, text-decoration 0.2s;
+    text-align: center;
+}
+nav a:hover {
+    color: #ffb970;
+    text-decoration: underline;
+}
+
+/* Основной контент с карточками */
+.main-content {
+    display: flex;
+    justify-content: center;
+    gap: 38px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+/* Карточка меню */
+.card {
+    background: #fff9f4;
+    border: 1px solid #eedec8;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(60,40,20,0.08);
+    padding: 22px 20px;
+    width: 260px;
+    min-height: 160px;
+    transition: box-shadow 0.2s;
+    text-align: center;
+}
+.card:hover {
+    box-shadow: 0 4px 24px rgba(60,40,20,0.12);
+}
+
+/* Заголовок карточки */
+.card-title {
+    font-size: 1.18em;
+    font-weight: bold;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    justify-content: center;
+    text-align: center;
+}
+.card-title.esp { color: #795785; }
+.card-title.croiss { color: #e3a978; }
+.card-title.desr { color: #f29a8c; }
+.card-title.cold { color: #c3346d; }
+
+/* Описание внутри карточки */
+.card p {
+    margin: 0;
+    color: #664739;
+    font-size: 1em;
+    text-align: center;
+}
+
+/* Футер */
+footer {
+    background: #4b2e19;
+    color: #fff4e7;
+    text-align: center;
+    padding: 13px 0;
+    font-size: 0.96em;
+    margin-top: 62px;
+}
